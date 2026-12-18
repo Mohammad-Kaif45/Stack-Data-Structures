@@ -16,7 +16,7 @@ public class ValidParenthesis {
                 }
             }
         }
-        return st.isEmpty();
+        return st.isEmpty(); // return true or false
     }
     public static void main(String[] args) {
         String str = "()[{}()]";
